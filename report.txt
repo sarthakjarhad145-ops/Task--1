@@ -1,0 +1,17 @@
+“A bar chart was created to visualize the distribution of gender in the Titanic dataset.
+The chart shows the number of male and female passengers, helping us understand the gender composition of the population.”
+
+OR (if histogram):
+
+“A histogram was used to visualize the age distribution of passengers.
+It shows how passengers are spread across different age groups.”
+
+✅ Summary (What you actually did)
+
+✔ Loaded the Titanic dataset
+
+✔ Selected a variable (Sex / Age)
+
+✔ Chose correct visualization technique
+
+✔ Plotted the distribution using Matplotlib
